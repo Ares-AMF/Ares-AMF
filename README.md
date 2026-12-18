@@ -8,9 +8,9 @@
 
 ## Ares A.M.F. — CTO y arquitecto de software @ Chúuk
 
-Construyo productos de 0 → 1 donde el software sale de la pantalla: **un laboratorio clínico, un cultivo, un reactor de agua**. Backend en **Python (FastAPI)**, interfaces en **Vue**, **PostgreSQL**, y modelos que corren **en el borde** cuando no hay internet.
+Construyo productos de 0 → 1 donde el software sale de la pantalla: **un laboratorio clínico, un cultivo, un reactor de agua**. Backend en **Python (FastAPI)**, interfaces en **Vue**, **PostgreSQL**, y modelos que corren **en el borde** cuando no hay internet. En IA entreno mis propios modelos de detección (familia YOLO), corro **LLMs locales** y los ajusto con **LoRA**.
 
-Soy **CTO de Chúuk** y estudio Ingeniería en Sistemas Computacionales en Chihuahua, México. 🏆 **Primer lugar absoluto en la FECI 2025 (AgriTech) y en la FECI 2026 (Redox-IA).**
+Soy de **Ciudad Juárez**, CTO de Chúuk y estudio Ingeniería en Sistemas Computacionales. 🏆 **Primer lugar absoluto en la FECI 2025 (AgriTech) y en la FECI 2026 (Redox-IA).**
 
 **Siempre abierto a colaborar** — si tienes un problema difícil de software o IA, escríbeme.
 
