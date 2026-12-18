@@ -6,30 +6,28 @@
 
 </div>
 
-## Ares A.M.F. — CTO @ Chúuk
+## Ares A.M.F. — CTO y arquitecto de software @ Chúuk
 
-Construyo productos de 0 → 1 donde el software toca el mundo físico: **visión por computadora en el campo, laboratorios clínicos y almacenes**. Backend en **Python (FastAPI)**, interfaces en **Vue**, y modelos que corren **en el borde** cuando no hay internet.
+Construyo productos de 0 → 1 donde el software sale de la pantalla: **un laboratorio clínico, un cultivo, un reactor de agua**. Backend en **Python (FastAPI)**, interfaces en **Vue**, **PostgreSQL**, y modelos que corren **en el borde** cuando no hay internet.
 
-Soy **CTO de Chúuk** y estudio Ingeniería en Sistemas Computacionales en Chihuahua, México. 🏆 **1er lugar absoluto — FECI 2025.**
+Soy **CTO de Chúuk** y estudio Ingeniería en Sistemas Computacionales en Chihuahua, México. 🏆 **Primer lugar absoluto en la FECI 2025 (AgriTech) y en la FECI 2026 (Redox-IA).**
 
 **Siempre abierto a colaborar** — si tienes un problema difícil de software o IA, escríbeme.
 
 ```text
 ares@github ~ $ cat ahora.txt
-→ Llevando AgriTech a parcelas reales (despliegue en campo, 2026)
-→ Integrando cálculos bioquímicos en LabSnap junto a Adaca Medical
-→ Escribiendo herramientas pequeñas y rápidas, sin dependencias
+→ LabSnap en producción en un laboratorio clínico
+→ Reconstruyendo AgriTech como Agroscop
+→ Infraestructura y seguridad de los productos de Chúuk
 ```
 
-### Productos — Chúuk
+### Proyectos
 
 | | Proyecto | Qué resuelve | Stack |
 |:-:|:--|:--|:--|
-| 🌱 | **AgriTech** | Detecta plagas en cultivo con IA, 100 % offline en el campo. | `FastAPI` `YOLOv8n` `Edge` |
-| 🧪 | **LabSnap** | LIS para 22+ tipos de estudios clínicos, con respaldo corporativo. | `Laravel` `Vue` `PostgreSQL` |
-| 🔬 | **MicroOV** | Análisis microscópico en segundos, guiado por IA. | `YOLOv8` `GPT-4` `FastAPI` |
-| 📦 | **Smart-FIFO** | Rotación FIFO garantizada con QR y mapa del almacén. | `FastAPI` `MySQL` |
-| 📱 | **CellyApp** | Una base de código para escritorio y Android. | `TypeScript` `Chromium` |
+| 🧪 | **LabSnap** | Sistema de laboratorio clínico en producción: trazabilidad, NOM-007, analizadores, control de calidad y CFDI. | `FastAPI` `Vue` `PostgreSQL` |
+| 🌱 | **AgriTech → Agroscop** | Detección de enfermedades del aguacate con IA en el borde; hoy rumbo al monitoreo satelital. 🏆 FECI 2025 | `FastAPI` `YOLOv8n` `MQTT` |
+| 💧 | **Redox-IA** | Sensores de calidad del agua explicados en lenguaje claro por un LLM local, sin internet. 🏆 FECI 2026 | `Raspberry Pi` `TypeScript` `Ollama` |
 
 ### Open source
 
@@ -42,12 +40,12 @@ ares@github ~ $ cat ahora.txt
 ### Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,php,laravel,ts,js,vue,tailwind,postgres,mysql,docker,linux,git&theme=dark&perline=14" alt="Python, FastAPI, PyTorch, PHP, Laravel, TypeScript, JavaScript, Vue, Tailwind, PostgreSQL, MySQL, Docker, Linux, Git" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,php,ts,js,vue,react,tailwind,postgres,mysql,docker,nginx,linux,raspberrypi,git&theme=dark&perline=16" alt="Python, FastAPI, PyTorch, PHP, TypeScript, JavaScript, Vue, React, Tailwind, PostgreSQL, MySQL, Docker, Nginx, Linux, Raspberry Pi, Git" />
 </p>
 
 <div align="center">
 
-<a href="https://ares-amf.github.io/Portafolio/"><img src="https://img.shields.io/badge/Portafolio-9F1010?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
+<a href="https://ares-amf.github.io/portafolio/"><img src="https://img.shields.io/badge/Portafolio-9F1010?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
 <a href="https://www.linkedin.com/in/ares-arturo-molina-franco"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <sub>Fuera del teclado: dibujo, escribo, biología y mucha música 🎶</sub>
